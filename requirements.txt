@@ -1,0 +1,8 @@
+mediapipe>=1.5,<2
+opencv-contrib-python>=5.1,<6
+moderngl>=5.12,<6
+glfw>=2.8,<3
+numpy>=2,<3
+sounddevice>=0.5,<1
+imageio-ffmpeg>=0.6,<1
+Pillow>=11

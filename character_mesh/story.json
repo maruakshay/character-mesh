@@ -1,0 +1,47 @@
+{
+  "characters": [
+    {
+      "id": "astronaut", "name": "Astronaut", "voice": "radio",
+      "places": [
+        {"id": "ship", "scenes": [
+          {"caption": "Day 412. A signal wakes the ship.", "goal": "walk", "x": 0.75, "hint": "Hold one open hand out to the side to walk right."},
+          {"caption": "The core is still warm.", "goal": "grab", "prop": "core", "hint": "Pinch next to the glowing core to pick it up."},
+          {"caption": "One push, and the engines answer.", "goal": "power", "hint": "Make a fist for one second, then open your hand."},
+          {"caption": "A world of light fills the window.", "goal": "swipe", "hint": "Swipe an open hand to the left to land."}]},
+        {"id": "crystals", "scenes": [
+          {"caption": "The signal comes from the crystals.", "goal": "walk", "x": 0.6, "hint": "Hold one open hand out to the side to walk right."},
+          {"caption": "They hum when you come near.", "goal": "grab", "prop": "shard", "hint": "Pinch next to the crystal to pick it up."},
+          {"caption": "Give it back to the beacon.", "goal": "throw", "hint": "Move your hand quickly and open the pinch to throw."},
+          {"caption": "The whole valley sings. We are not alone.", "goal": "power", "hint": "Make a fist for one second, then open your hand."}]}]
+    },
+    {
+      "id": "hero", "name": "Hooded Hero", "voice": "deep",
+      "places": [
+        {"id": "forest", "scenes": [
+          {"caption": "They say the old gate has slept for ages.", "goal": "walk", "x": 0.7, "hint": "Hold one open hand out to the side to walk right."},
+          {"caption": "Every quest needs a light.", "goal": "grab", "prop": "lantern", "hint": "Pinch next to the lantern to pick it up."},
+          {"caption": "Speak to the stones, and they will listen.", "goal": "power", "hint": "Make a fist for one second, then open your hand."},
+          {"caption": "The gate is open. Something breathes beyond it.", "goal": "swipe", "hint": "Swipe an open hand to the left to go through."}]},
+        {"id": "castle", "scenes": [
+          {"caption": "The dragon opens one eye.", "goal": "zoom", "hint": "Hold up two open hands and move them apart or together."},
+          {"caption": "It guards a single orb.", "goal": "grab", "prop": "orb", "hint": "Walk right, then pinch next to the orb to pick it up."},
+          {"caption": "Maybe it only wants to play.", "goal": "throw", "hint": "Move your hand quickly and open the pinch to throw."},
+          {"caption": "And that is how I met my best friend.", "goal": "power", "hint": "Make a fist for one second, then open your hand."}]}]
+    },
+    {
+      "id": "kite", "name": "Kite Runner", "voice": "natural",
+      "places": [
+        {"id": "market", "scenes": [
+          {"caption": "The night before the kite festival.", "goal": "walk", "x": 0.95, "hint": "Hold one open hand out to the side to walk right."},
+          {"caption": "First, one cutting chai.", "goal": "grab", "prop": "chai", "hint": "Pinch next to the glass to pick it up."},
+          {"caption": "Look at all these lights!", "goal": "zoom", "hint": "Hold up two open hands and move them apart or together."},
+          {"caption": "Sunrise. Everyone to the roof!", "goal": "swipe", "hint": "Swipe an open hand to the left to climb up."}]},
+        {"id": "rooftop", "scenes": [
+          {"caption": "The whole city is looking up.", "goal": "walk", "x": 0.7, "hint": "Hold one open hand out to the side to walk right."},
+          {"caption": "This one is mine.", "goal": "grab", "prop": "kite", "hint": "Pinch next to the kite to pick it up."},
+          {"caption": "Wait for the wind... now!", "goal": "throw", "hint": "Move your hand up quickly and open the pinch to launch it."},
+          {"caption": "Kai po che!", "goal": "power", "hint": "Make a fist for one second, then open your hand."}]}]
+    }
+  ],
+  "free": "Your story is complete. Keep playing, or swipe to change place."
+}
