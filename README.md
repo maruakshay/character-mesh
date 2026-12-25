@@ -101,11 +101,11 @@ This plays your recording again in Blender. It chooses film shots: wide at the s
 
 | Quality | Size (vertical) | Time for one frame on an M5 MacBook Air |
 |---|---|---|
-| `--quality draft` | 540x960 | DRAFT_TIME |
-| `--quality medium` (default) | 810x1440 | MEDIUM_TIME |
+| `--quality draft` | 540x960 | 5 to 20 seconds |
+| `--quality medium` (default) | 810x1440 | 15 to 40 seconds |
 | `--quality high`, with fog | 1080x1920 | About 1 minute or more |
 
-One second of video is 24 frames, so start with a short recording and `draft`. You can stop at any time. Run the same command again, and it continues from the last finished frame. The first render also needs a few minutes to prepare the graphics card.
+The spaceship is fast and the forest is slow. One second of video is 24 frames, so 10 seconds of video takes about 20 to 80 minutes in `draft`, and 1 to 3 hours in `medium`. Start with a short recording and `draft`. You can stop at any time. Run the same command again, and it continues from the last finished frame. The first render also needs a few minutes to prepare the graphics card.
 
 `--camera recorded` keeps the live camera. `--no-captions` removes the story text. For a full list, use `--help`.
 

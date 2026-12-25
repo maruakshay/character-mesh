@@ -127,7 +127,7 @@ class App:
         t = sorted((os.path.join(self.a.out, d) for d in os.listdir(self.a.out) if d.endswith('.take')), key=os.path.getmtime) if os.path.isdir(self.a.out) else []
         if not t: return self.say('Record a video first.')
         self.film_log = os.path.join(t[-1], 'cinematic.log')
-        self.film = subprocess.Popen([sys.executable, '-m', 'character_mesh.cinematic', t[-1]], cwd=ROOT, stdout=open(self.film_log, 'w'), stderr=subprocess.STDOUT, start_new_session=True); self.film_t = 0.; self.say('Blender is starting. The first time takes a few minutes.', 8)
+        self.film = subprocess.Popen([sys.executable, '-u', '-m', 'character_mesh.cinematic', os.path.abspath(t[-1])], cwd=ROOT, stdout=open(self.film_log, 'w'), stderr=subprocess.STDOUT, start_new_session=True); self.film_t = 0.; self.say('Blender is starting. The first time takes a few minutes.', 8)
 
     def _film_status(self, now):
         if self.film and now > self.film_t:
@@ -141,8 +141,10 @@ class App:
         if self.cam_error and not self.cam: return self.cam_error, True
         if self.cam and self.cam.error: return self.cam.error, True
         if now < self.note_t: return self.note, False
-        if self.lost > 1: return 'I cannot see your face. Sit in front of the camera, with light on your face.', True
-        a = self.w.actions; return (a.label if a and a.label else self._film_status(now) or 'Voice: ' + VOICES[self.cur_voice()][0]), False
+        film = self._film_status(now)
+        if now < self.note_t: return self.note, False
+        if self.lost > 1 and not film: return 'I cannot see your face. Sit in front of the camera, with light on your face.', True
+        a = self.w.actions; return (a.label if a and a.label else film or 'Voice: ' + VOICES[self.cur_voice()][0]), False
 
     def run(self):
         g, last = self.g, time.perf_counter()
